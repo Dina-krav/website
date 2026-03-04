@@ -1,0 +1,13 @@
+@import "../_globalColor";
+
+.dark-mode {
+  background-color: $darkBackground;
+  color: white;
+  transition: "0.1s";
+}
+
+.hero-wrap {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+}

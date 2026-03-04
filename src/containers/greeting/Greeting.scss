@@ -1,0 +1,136 @@
+@import "../../_globalColor";
+
+/* Container */
+.greet-main {
+  width: 90%;
+  padding: 20px 10px;
+  margin: 0 auto;
+  margin-top: 2rem;
+
+  position: relative;
+  overflow: hidden;
+
+  /* Use viewport height instead of fixed 1100px */
+  min-height: 75vh;
+}
+
+/* Keep the hero content centered */
+.greeting-main {
+  position: relative;
+  z-index: 1;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+
+  min-height: 75vh;
+}
+
+/* Text wrapper */
+.greeting-text-div {
+  max-width: 900px;
+}
+
+/* Remove any background blocks behind text */
+.greeting-text,
+.greeting-text-p,
+.greeting-text-div,
+.greeting-main {
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  backdrop-filter: none !important;
+}
+
+.subTitle {
+  color: $subTitle !important;
+}
+
+/* Typography */
+.greeting-text {
+  font-size: 70px;
+  line-height: 1.1;
+  color: $textColor !important;
+  margin: 0;
+}
+
+.greeting-text-p {
+  font-size: 28px;
+  line-height: 1.4;
+  margin-top: 18px;
+  margin-bottom: 0;
+}
+
+/* Buttons */
+.button-greeting-div {
+  display: flex;
+  gap: 14px;
+  justify-content: center;
+  margin-top: 34px;
+}
+
+.download-link-button {
+  text-decoration: none;
+}
+
+/* Wave animation (optional) */
+.wave-emoji {
+  animation-duration: 1.8s;
+  animation-iteration-count: infinite;
+  animation-name: wave;
+  display: inline-block;
+  transform-origin: 70% 70%;
+}
+
+@keyframes wave {
+  0% { transform: rotate(0deg); }
+  10% { transform: rotate(-10deg); }
+  20% { transform: rotate(12deg); }
+  30% { transform: rotate(-10deg); }
+  40% { transform: rotate(9deg); }
+  50% { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}
+
+/* Responsive */
+@media (max-width: 1380px) {
+  .greeting-text {
+    font-size: 50px;
+  }
+  .greeting-text-p {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .greet-main {
+    min-height: 70vh;
+  }
+
+  .greeting-main {
+    min-height: 70vh;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .greeting-text {
+    font-size: 34px;
+  }
+
+  .greeting-text-p {
+    font-size: 16px;
+    line-height: 1.4;
+  }
+
+  .button-greeting-div {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 320px) {
+  .greet-main {
+    width: auto;
+  }
+}
